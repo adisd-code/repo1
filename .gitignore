@@ -1,0 +1,11 @@
+# repo1 tracks only the projects listed below.
+# Every other folder in CC is ignored here, because it is its own repo.
+/*
+!/.gitignore
+!/HelloWorld/
+!/api_test/
+
+# Never commit these, in any project
+.venv/
+.env
+__pycache__/
